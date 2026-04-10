@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;800&display=swap');
+
+* { margin: 0; 
+    padding: 0;
+     box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+     }
+
+body {
+     background-color: #fdfdfd; 
+     color: #333;
+     }
+
+header {
+    background: #00f5d4; 
+    padding: 40px;
+    text-align: center;
+    color: #fff;
+    text-transform: uppercase;
+     position: sticky;
+}
+
+nav {
+    background: #7b2cbf; 
+    display: grid;
+    place-items: center;
+    height: 60px;
+     position: sticky;
+}
+
+nav ul {
+     display: flex;
+      list-style: none;
+       gap: 30px;
+        position: sticky;
+     }
+nav a {
+     color: white;
+      text-decoration: none;
+       font-weight: bold;
+        position: sticky;
+     }
+
+
+.seccion-grid {
+     padding: 40px;
+      text-align: center; 
+       position: sticky;
+    }
+.seccion-grid h2 {
+     color: #00f5d4;
+      margin-bottom: 20px;
+       font-size: 2rem; 
+        position: sticky;
+    }
+
+.cuadricula-productos {
+    display: grid;
+   
+    grid-template-columns: repeat(4, 1fr);
+    
+    grid-auto-rows: 250px;
+    gap: 15px;
+    max-width: 1200px;
+    margin: auto;
+     position: sticky;
+}
+
+.item {
+    position: relative;
+    border: 3px solid #00f5d4;
+    overflow: hidden;
+    border-radius: 10px;
+     position: sticky;
+}
+
+
+.destacado {
+    grid-column: span 2; 
+    grid-row: span 2;  
+     position: sticky;  
+}
+
+.largo {
+    grid-column: span 2; 
+}
+
+.item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.info {
+    position: absolute;
+    bottom: 0;
+    background: rgba(0, 245, 212, 0.8);
+    width: 100%;
+    padding: 10px;
+    color: white;
+     position: sticky;
+}
+
+
+.testimonios-grid {
+     padding: 40px;
+     background: #fee440; 
+ }
+.grid-opiniones {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.card-opinion {
+    background: white;
+    display: grid;
+    grid-template-columns: 80px 1fr; 
+    align-items: center;
+    padding: 20px;
+    border-radius: 50px 10px 50px 10px;
+}
+
+.card-opinion img {
+     width: 60px; height:
+      60px; border-radius: 50%;
+     }
+
+
+footer { background: #f15bb5; 
+     color: white; padding: 30px;
+     }
+.pie-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    text-align: center;
+}
